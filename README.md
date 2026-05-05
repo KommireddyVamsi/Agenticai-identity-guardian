@@ -105,6 +105,7 @@ Validation Engine
 │   └── invalid/        # Rejected records
 ```
 
+
 ---
 
 ### How to Run
@@ -113,12 +114,33 @@ Validation Engine
 # Clone the repository
 git clone https://github.com/your-username/ai-data-validation-agent.git
 
-# Navigate to project folder
-cd ai-data-validation-agent
+# Go to project folder
+cd ai-file-chat-app
 
-# Run the pipeline
-python main.py
+# Start the application
+python app.py
 ```
+
+Open your browser and go to:
+[http://127.0.0.1:5000/](http://127.0.0.1:5000/)
+
+Upload your file and the system will automatically process and generate the results.
+
+---
+
+### Configuration
+
+Before running the app, update your Azure OpenAI credentials in `app.py`:
+
+```python
+AZURE_OPENAI_ENDPOINT = "your-endpoint"
+AZURE_OPENAI_API_KEY = "your-api-key"
+```
+
+Make sure these values are set correctly for the application to work.
+
+---
+
 
 ---
 
